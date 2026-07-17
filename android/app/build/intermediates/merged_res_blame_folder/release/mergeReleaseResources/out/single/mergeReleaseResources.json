@@ -1,0 +1,174 @@
+[
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_home.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_tool_detail.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_tool_detail.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_circle.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_circle.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_pencil.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_pencil.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_rdl_logo.png.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/rdl_logo.png"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_live_scan_session.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_live_scan_session.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_nav_search.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_nav_search.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/menu_tool_search_menu.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/menu/tool_search_menu.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_nav_drawer.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_nav_drawer.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_nav_broadcast.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_nav_broadcast.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_bg_status_chip.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/bg_status_chip.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_sync_done.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_sync_done.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/menu_audit_menu.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/menu/audit_menu.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_rfid_scan.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_rfid_scan.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_main.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_bg_count_badge.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/bg_count_badge.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_delete.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_filter.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_item_session_tag.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_session_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_item_audit_tag.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_audit_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/menu_main_menu.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_drawer_scan.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_drawer_scan.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_sync_error.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_sync_error.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_item_drawer_tag.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_drawer_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_inventory.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_inventory.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_item_tag.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_bg_index_badge.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/bg_index_badge.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_bg_status_badge.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/bg_status_badge.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_nav_audit.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_nav_audit.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_auditing.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_auditing.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_dialog_simulate_scan.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/dialog_simulate_scan.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_bg_rssi_bar.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/bg_rssi_bar.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_tool_search.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_tool_search.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_item_tool.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_tool.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_dialog_tag_detail.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/dialog_tag_detail.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_nav_lock.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_nav_lock.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_item_exclusion_tag.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_exclusion_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_rfid_exclusion.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_rfid_exclusion.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/drawable_ic_sync.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/drawable/ic_sync.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-release-39:/layout_activity_settings.xml.flat",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_settings.xml"
+    }
+]

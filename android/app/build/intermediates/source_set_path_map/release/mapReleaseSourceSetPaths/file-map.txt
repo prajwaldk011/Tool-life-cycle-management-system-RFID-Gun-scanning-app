@@ -1,0 +1,42 @@
+com.rdl.toollifecycle.app-lifecycle-livedata-core-2.7.0-0 /home/prajwald/.gradle/caches/transforms-4/013ec019bc3f9d28df84c190ad11a37e/transformed/lifecycle-livedata-core-2.7.0/res
+com.rdl.toollifecycle.app-lifecycle-viewmodel-2.7.0-1 /home/prajwald/.gradle/caches/transforms-4/090621f70747368b71a5cd1bd2a1a74a/transformed/lifecycle-viewmodel-2.7.0/res
+com.rdl.toollifecycle.app-transition-1.2.0-2 /home/prajwald/.gradle/caches/transforms-4/205a264454f5bdc2be9b56f538431f8c/transformed/transition-1.2.0/res
+com.rdl.toollifecycle.app-jetified-lifecycle-process-2.7.0-3 /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/res
+com.rdl.toollifecycle.app-core-runtime-2.2.0-4 /home/prajwald/.gradle/caches/transforms-4/2b6757631f6c82bea10a1f71ec8ad749/transformed/core-runtime-2.2.0/res
+com.rdl.toollifecycle.app-material-1.11.0-5 /home/prajwald/.gradle/caches/transforms-4/37bd013277d2371418a4f74250ac8f4d/transformed/material-1.11.0/res
+com.rdl.toollifecycle.app-jetified-lifecycle-viewmodel-ktx-2.7.0-6 /home/prajwald/.gradle/caches/transforms-4/41af083ac3536cc7f4106f3e77fb01f6/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/res
+com.rdl.toollifecycle.app-jetified-viewpager2-1.1.0-beta02-7 /home/prajwald/.gradle/caches/transforms-4/58a449e88eabc6749149664b7d03c7f0/transformed/jetified-viewpager2-1.1.0-beta02/res
+com.rdl.toollifecycle.app-drawerlayout-1.1.1-8 /home/prajwald/.gradle/caches/transforms-4/5a150eac2e0e1661cd0684d5f59b5b03/transformed/drawerlayout-1.1.1/res
+com.rdl.toollifecycle.app-coordinatorlayout-1.1.0-9 /home/prajwald/.gradle/caches/transforms-4/61b219a2b665b6b546f1e59adca8aa9b/transformed/coordinatorlayout-1.1.0/res
+com.rdl.toollifecycle.app-jetified-savedstate-ktx-1.2.1-10 /home/prajwald/.gradle/caches/transforms-4/643c38825c638985fb5db81e940b058f/transformed/jetified-savedstate-ktx-1.2.1/res
+com.rdl.toollifecycle.app-jetified-core-ktx-1.12.0-11 /home/prajwald/.gradle/caches/transforms-4/6b7a456a910c2afa65a2fc81e5a1c28f/transformed/jetified-core-ktx-1.12.0/res
+com.rdl.toollifecycle.app-constraintlayout-2.1.4-12 /home/prajwald/.gradle/caches/transforms-4/70b7b151f3dea3fcbd741755e88cd74f/transformed/constraintlayout-2.1.4/res
+com.rdl.toollifecycle.app-lifecycle-runtime-2.7.0-13 /home/prajwald/.gradle/caches/transforms-4/7247a6462daa6f195bbd99defc7a7b55/transformed/lifecycle-runtime-2.7.0/res
+com.rdl.toollifecycle.app-jetified-lifecycle-livedata-ktx-2.7.0-14 /home/prajwald/.gradle/caches/transforms-4/836be34beda6588c2c2206992cf5a9c6/transformed/jetified-lifecycle-livedata-ktx-2.7.0/res
+com.rdl.toollifecycle.app-lifecycle-livedata-2.7.0-15 /home/prajwald/.gradle/caches/transforms-4/8459bfb3fcdc07ec0f64389e1dfdeab5/transformed/lifecycle-livedata-2.7.0/res
+com.rdl.toollifecycle.app-jetified-lifecycle-livedata-core-ktx-2.7.0-16 /home/prajwald/.gradle/caches/transforms-4/8a41665acba22d455a49e5c7a449ff60/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.rdl.toollifecycle.app-fragment-1.3.6-17 /home/prajwald/.gradle/caches/transforms-4/919b598e297fcac0a309be0c74dbe4ab/transformed/fragment-1.3.6/res
+com.rdl.toollifecycle.app-jetified-activity-ktx-1.8.2-18 /home/prajwald/.gradle/caches/transforms-4/9697a37d2ebda446cf892f085933c081/transformed/jetified-activity-ktx-1.8.2/res
+com.rdl.toollifecycle.app-jetified-savedstate-1.2.1-19 /home/prajwald/.gradle/caches/transforms-4/9be6c0da99fe56031d066936709320b8/transformed/jetified-savedstate-1.2.1/res
+com.rdl.toollifecycle.app-jetified-emoji2-1.2.0-20 /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/res
+com.rdl.toollifecycle.app-jetified-profileinstaller-1.3.0-21 /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/res
+com.rdl.toollifecycle.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-22 /home/prajwald/.gradle/caches/transforms-4/b0d2cb51899a3ebd31041cbe4a7bbd4b/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.rdl.toollifecycle.app-jetified-activity-1.8.2-23 /home/prajwald/.gradle/caches/transforms-4/b3867f37e6575b15c33fbb83a901242c/transformed/jetified-activity-1.8.2/res
+com.rdl.toollifecycle.app-jetified-BarcodeScannerLibrary-24 /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/res
+com.rdl.toollifecycle.app-cardview-1.0.0-25 /home/prajwald/.gradle/caches/transforms-4/bc7a4bf277149cd725177ff7227aa107/transformed/cardview-1.0.0/res
+com.rdl.toollifecycle.app-core-1.12.0-26 /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/res
+com.rdl.toollifecycle.app-recyclerview-1.3.2-27 /home/prajwald/.gradle/caches/transforms-4/ca3178a0a9d7048b3ea524c93cfa6db4/transformed/recyclerview-1.3.2/res
+com.rdl.toollifecycle.app-jetified-emoji2-views-helper-1.2.0-28 /home/prajwald/.gradle/caches/transforms-4/cc81c2313115387d1a37c82999e9c7f5/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.rdl.toollifecycle.app-jetified-appcompat-resources-1.6.1-29 /home/prajwald/.gradle/caches/transforms-4/ce846cd3f4d13bc357fb995e3d5d2260/transformed/jetified-appcompat-resources-1.6.1/res
+com.rdl.toollifecycle.app-jetified-customview-poolingcontainer-1.0.0-30 /home/prajwald/.gradle/caches/transforms-4/cfae795a30b5749019adb16b86fd7efa/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.rdl.toollifecycle.app-appcompat-1.6.1-31 /home/prajwald/.gradle/caches/transforms-4/e256df3718cfc01d3606bd46a5010a10/transformed/appcompat-1.6.1/res
+com.rdl.toollifecycle.app-jetified-annotation-experimental-1.3.0-32 /home/prajwald/.gradle/caches/transforms-4/e76862c6d3a421ba3db0384e233285b4/transformed/jetified-annotation-experimental-1.3.0/res
+com.rdl.toollifecycle.app-jetified-startup-runtime-1.1.1-33 /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/res
+com.rdl.toollifecycle.app-jetified-lifecycle-runtime-ktx-2.7.0-34 /home/prajwald/.gradle/caches/transforms-4/fad9e949c834b755c8507124b673a704/transformed/jetified-lifecycle-runtime-ktx-2.7.0/res
+com.rdl.toollifecycle.app-pngs-35 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/build/generated/res/pngs/release
+com.rdl.toollifecycle.app-resValues-36 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/build/generated/res/resValues/release
+com.rdl.toollifecycle.app-packageReleaseResources-37 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.rdl.toollifecycle.app-packageReleaseResources-38 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.rdl.toollifecycle.app-release-39 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.rdl.toollifecycle.app-main-40 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/res
+com.rdl.toollifecycle.app-release-41 /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/release/res

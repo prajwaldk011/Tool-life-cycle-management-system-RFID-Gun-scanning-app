@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="@dimen/screen_padding_h"
+    android:paddingVertical="@dimen/spacing_lg">
+
+    <!-- Index badge -->
+    <TextView
+        android:id="@+id/tvSessionTagIndex"
+        android:layout_width="@dimen/badge_index_size"
+        android:layout_height="@dimen/badge_index_size"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_sm"
+        android:textStyle="bold"
+        android:background="@drawable/bg_index_badge" />
+
+    <!-- EPC -->
+    <TextView
+        android:id="@+id/tvSessionTagEpc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/spacing_lg"
+        android:text="E280000000000000AAAABBBB"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_md"
+        android:fontFamily="monospace"
+        android:ellipsize="end"
+        android:singleLine="true" />
+
+    <!-- Timestamp -->
+    <TextView
+        android:id="@+id/tvSessionTagTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_lg"
+        android:text="12:00:00"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_sm" />
+
+</LinearLayout>

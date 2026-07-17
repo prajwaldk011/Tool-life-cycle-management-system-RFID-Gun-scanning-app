@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tool Life Cycle Management</string>
+    <string name="app_title">TOOL LIFE CYCLE MANAGEMENT</string>
+    <string name="scanned_tags">SCANNED TAGS</string>
+    <string name="no_tags_scanned">No tags scanned yet</string>
+    <string name="bring_tags_near_reader">Bring RFID tags near the reader</string>
+    <string name="clear_list">Clear List</string>
+    <string name="rfid_connected">RFID module connected</string>
+    <string name="rfid_not_available">RFID module not available</string>
+    <string name="rfid_error">RFID module error</string>
+    <string name="footer_text">RDL Technologies Pvt Ltd © 2026</string>
+    <string name="drawer_scan">Drawer Scan</string>
+</resources>

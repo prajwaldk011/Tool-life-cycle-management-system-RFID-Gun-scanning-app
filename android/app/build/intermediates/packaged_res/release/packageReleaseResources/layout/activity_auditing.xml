@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light">
+
+    <!-- Header / AppBar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:elevation="4dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/toolbar_min_height"
+            android:paddingVertical="@dimen/spacing_md">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/logo_lg"
+                    android:layout_height="@dimen/logo_lg"
+                    android:src="@drawable/rdl_logo"
+                    android:contentDescription="@string/app_name"
+                    android:scaleType="fitCenter" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/spacing_lg"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Auditing"
+                        android:textColor="@color/primary_blue"
+                        android:textSize="@dimen/text_xl"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Calibration status check"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/text_sm" />
+
+                </LinearLayout>
+
+                <!-- RFID Status Dot -->
+                <ImageView
+                    android:id="@+id/ivStatusIndicator"
+                    android:layout_width="@dimen/icon_status_dot"
+                    android:layout_height="@dimen/icon_status_dot"
+                    android:layout_marginEnd="@dimen/spacing_lg"
+                    android:src="@drawable/ic_circle"
+                    android:contentDescription="RFID Status" />
+
+            </LinearLayout>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- Summary row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="@dimen/screen_padding_h"
+            android:paddingTop="@dimen/section_spacing"
+            android:paddingBottom="@dimen/spacing_lg">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SCANNED TAGS"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_md"
+                android:textStyle="bold"
+                android:letterSpacing="0.1" />
+
+            <!-- Calibrated count -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginEnd="@dimen/spacing_lg">
+
+                <View
+                    android:layout_width="@dimen/spacing_lg"
+                    android:layout_height="@dimen/spacing_lg"
+                    android:background="#2E7D32"
+                    android:layout_marginEnd="@dimen/spacing_sm" />
+
+                <TextView
+                    android:id="@+id/tvCalibratedCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 OK"
+                    android:textColor="#2E7D32"
+                    android:textSize="@dimen/text_md"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Not-calibrated count -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginEnd="@dimen/spacing_lg">
+
+                <View
+                    android:layout_width="@dimen/spacing_lg"
+                    android:layout_height="@dimen/spacing_lg"
+                    android:background="#C62828"
+                    android:layout_marginEnd="@dimen/spacing_sm" />
+
+                <TextView
+                    android:id="@+id/tvNotCalibratedCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 NG"
+                    android:textColor="#C62828"
+                    android:textSize="@dimen/text_md"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Total count badge -->
+            <TextView
+                android:id="@+id/tvTagCount"
+                android:layout_width="@dimen/badge_count_size_lg"
+                android:layout_height="@dimen/badge_count_size_lg"
+                android:text="0"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_badge"
+                android:textStyle="bold"
+                android:background="@drawable/bg_count_badge" />
+        </LinearLayout>
+
+        <!-- Empty State -->
+        <LinearLayout
+            android:id="@+id/emptyStateLayout"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:visibility="visible">
+
+            <ImageView
+                android:layout_width="@dimen/icon_empty_state"
+                android:layout_height="@dimen/icon_empty_state"
+                android:src="@drawable/ic_rfid_scan"
+                android:contentDescription="No tags"
+                android:alpha="0.5" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/section_spacing"
+                android:text="No tags scanned yet"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_empty_title"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="Bring tags near reader to check calibration"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_lg" />
+        </LinearLayout>
+
+        <!-- RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewAudit"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/spacing_sm"
+            android:paddingBottom="80dp"
+            android:clipToPadding="false"
+            android:visibility="gone" />
+
+        <!-- Clear Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClearAudit"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height_lg"
+            android:layout_marginHorizontal="@dimen/button_margin_h"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:text="CLEAR"
+            android:textSize="@dimen/text_xl"
+            android:textStyle="bold"
+            app:backgroundTint="@color/button_dark"
+            app:icon="@drawable/ic_delete"
+            app:iconTint="@color/white"
+            app:cornerRadius="@dimen/corner_md" />
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/footer_height_lg"
+            android:gravity="center"
+            android:background="@color/primary_blue"
+            android:text="@string/footer_text"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_md" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

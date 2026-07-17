@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_lg"
+    app:cardCornerRadius="@dimen/corner_xs"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/card_padding">
+
+        <!-- RSSI Signal Bar (colored indicator on the left) -->
+        <LinearLayout
+            android:layout_width="@dimen/spacing_md"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginEnd="@dimen/spacing_lg">
+
+            <View
+                android:id="@+id/viewRssiBar"
+                android:layout_width="@dimen/spacing_md"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_rssi_bar"
+                android:minHeight="@dimen/toolbar_min_height" />
+        </LinearLayout>
+
+        <!-- Tag Details (center) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- EPC -->
+            <TextView
+                android:id="@+id/tvDrawerEpc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EPC: 000000000000"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_sm"
+                android:fontFamily="monospace"
+                android:ellipsize="end"
+                android:singleLine="true" />
+
+            <!-- Instrument Name (registered) -->
+            <TextView
+                android:id="@+id/tvDrawerToolName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="Instrument Name"
+                android:textColor="@color/primary_blue"
+                android:textSize="@dimen/text_xl"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <!-- Control No + Item Type row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="@dimen/spacing_xs">
+
+                <TextView
+                    android:id="@+id/tvDrawerControlNo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Control No: T-001"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_md"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tvDrawerType"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Type: Gauge"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_md"
+                    android:gravity="end"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Colour row -->
+            <TextView
+                android:id="@+id/tvDrawerColour"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:text="Colour: Yellow"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_md"
+                android:visibility="gone" />
+
+            <!-- Unregistered label -->
+            <TextView
+                android:id="@+id/tvDrawerUnregistered"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="Unregistered Tag"
+                android:textColor="@color/status_orange"
+                android:textSize="@dimen/text_md"
+                android:textStyle="italic"
+                android:visibility="visible" />
+
+            <!-- Timestamp -->
+            <TextView
+                android:id="@+id/tvDrawerTimestamp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:text="12:00:00"
+                android:textColor="@color/text_hint"
+                android:textSize="@dimen/text_xs" />
+        </LinearLayout>
+
+        <!-- RSSI value (right side) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginStart="@dimen/spacing_lg">
+
+            <TextView
+                android:id="@+id/tvDrawerRssiValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-45"
+                android:textColor="@color/status_green"
+                android:textSize="@dimen/text_empty_title"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="dBm"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_xs" />
+
+            <!-- Sync status icon -->
+            <ImageView
+                android:id="@+id/ivDrawerSyncStatus"
+                android:layout_width="@dimen/icon_sm"
+                android:layout_height="@dimen/icon_sm"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:src="@drawable/ic_sync"
+                android:contentDescription="Sync status" />
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ══════════════════════════════════════════════════════
+         NORMAL SCREEN OVERRIDES (screens ≥ 360dp wide)
+         These restore the original design values for phones
+         and tablets wider than the Zebra 4" (≈320dp wide).
+         ══════════════════════════════════════════════════════ -->
+
+    <!-- Text Sizes -->
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_sm">11sp</dimen>
+    <dimen name="text_md">12sp</dimen>
+    <dimen name="text_lg">13sp</dimen>
+    <dimen name="text_xl">14sp</dimen>
+    <dimen name="text_title">15sp</dimen>
+    <dimen name="text_empty_title">16sp</dimen>
+    <dimen name="text_counter_large">40sp</dimen>
+    <dimen name="text_badge">14sp</dimen>
+
+    <!-- Logos / Icons -->
+    <dimen name="logo_sm">36dp</dimen>
+    <dimen name="logo_md">40dp</dimen>
+    <dimen name="logo_lg">48dp</dimen>
+    <dimen name="module_icon_circle">52dp</dimen>
+    <dimen name="module_icon_circle_radius">26dp</dimen>
+    <dimen name="module_icon_padding">12dp</dimen>
+    <dimen name="icon_status_dot">12dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_empty_state">100dp</dimen>
+    <dimen name="icon_session_scan">64dp</dimen>
+
+    <!-- Badges -->
+    <dimen name="badge_count_size">30dp</dimen>
+    <dimen name="badge_count_size_lg">36dp</dimen>
+    <dimen name="badge_index_size">26dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">6dp</dimen>
+    <dimen name="spacing_md">8dp</dimen>
+    <dimen name="spacing_lg">12dp</dimen>
+
+    <!-- Screen / Card Padding -->
+    <dimen name="screen_padding_h">16dp</dimen>
+    <dimen name="screen_padding_v">12dp</dimen>
+    <dimen name="card_padding">10dp</dimen>
+    <dimen name="card_padding_lg">14dp</dimen>
+    <dimen name="header_padding_h">14dp</dimen>
+    <dimen name="header_padding_v">12dp</dimen>
+    <dimen name="tile_padding_top">18dp</dimen>
+    <dimen name="tile_padding_bottom">16dp</dimen>
+    <dimen name="tile_padding_h">12dp</dimen>
+    <dimen name="tile_margin">5dp</dimen>
+    <dimen name="section_spacing">10dp</dimen>
+    <dimen name="item_spacing_top">10dp</dimen>
+    <dimen name="button_margin_h">12dp</dimen>
+
+    <!-- Heights -->
+    <dimen name="toolbar_min_height">48dp</dimen>
+    <dimen name="button_height">46dp</dimen>
+    <dimen name="button_height_lg">56dp</dimen>
+    <dimen name="footer_height">28dp</dimen>
+    <dimen name="footer_height_lg">40dp</dimen>
+    <dimen name="tab_height">50dp</dimen>
+    <dimen name="audit_stripe_height">56dp</dimen>
+
+    <!-- Corner Radii -->
+    <dimen name="corner_xs">8dp</dimen>
+    <dimen name="corner_sm">10dp</dimen>
+    <dimen name="corner_md">12dp</dimen>
+    <dimen name="corner_lg">14dp</dimen>
+    <dimen name="corner_xl">16dp</dimen>
+
+</resources>

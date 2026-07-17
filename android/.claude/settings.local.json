@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew clean:*)",
+      "Bash(emulator -list-avds)",
+      "Bash(/home/prajwald/Android/Sdk/emulator/emulator -avd Medium_Phone_API_36.1 -no-snapshot-load)",
+      "Bash(echo \"Emulator started with PID $!\")"
+    ]
+  }
+}

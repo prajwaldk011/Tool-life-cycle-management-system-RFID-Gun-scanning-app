@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // Zebra RFID SDK - add local AAR or maven if available
+        flatDir {
+            dirs 'libs'
+        }
+    }
+}
+
+rootProject.name = "ToolLifeCycleManagement"
+include ':app'

@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/item_session_tag.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_session_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/item_exclusion_tag.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_exclusion_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/item_tool.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_tool.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_settings.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_tool_search.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_tool_search.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/dialog_tag_detail.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/dialog_tag_detail.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/item_audit_tag.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_audit_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_drawer_scan.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_drawer_scan.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/dialog_simulate_scan.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/dialog_simulate_scan.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_main.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/item_drawer_tag.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_drawer_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_rfid_exclusion.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_rfid_exclusion.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_auditing.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_auditing.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/item_tag.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/item_tag.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_tool_detail.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_tool_detail.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_live_scan_session.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_live_scan_session.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_home.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.rdl.toollifecycle.app-mergeReleaseResources-38:/layout/activity_inventory.xml",
+        "source": "com.rdl.toollifecycle.app-main-40:/layout/activity_inventory.xml"
+    }
+]

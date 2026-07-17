@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ══════════════════════════════════════════════
+         TEXT SIZES  (small screen: ~320dp wide Zebra)
+         Overridden in values-w360dp/ for normal phones
+         ══════════════════════════════════════════════ -->
+    <dimen name="text_xs">9sp</dimen>
+    <dimen name="text_sm">10sp</dimen>
+    <dimen name="text_md">11sp</dimen>
+    <dimen name="text_lg">12sp</dimen>
+    <dimen name="text_xl">13sp</dimen>
+    <dimen name="text_title">13sp</dimen>
+    <dimen name="text_empty_title">14sp</dimen>
+    <dimen name="text_counter_large">28sp</dimen>
+    <dimen name="text_badge">11sp</dimen>
+
+    <!-- ══════════════════════════════════
+         LOGO / ICON SIZES
+         ══════════════════════════════════ -->
+    <dimen name="logo_sm">28dp</dimen>
+    <dimen name="logo_md">32dp</dimen>
+    <dimen name="logo_lg">36dp</dimen>
+    <dimen name="module_icon_circle">40dp</dimen>
+    <dimen name="module_icon_circle_radius">20dp</dimen>
+    <dimen name="module_icon_padding">10dp</dimen>
+    <dimen name="icon_status_dot">10dp</dimen>
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_md">18dp</dimen>
+    <dimen name="icon_empty_state">64dp</dimen>
+    <dimen name="icon_session_scan">48dp</dimen>
+
+    <!-- ══════════════════════════════════
+         BADGES
+         ══════════════════════════════════ -->
+    <dimen name="badge_count_size">24dp</dimen>
+    <dimen name="badge_count_size_lg">28dp</dimen>
+    <dimen name="badge_index_size">20dp</dimen>
+
+    <!-- ══════════════════════════════════
+         SPACING
+         ══════════════════════════════════ -->
+    <dimen name="spacing_xs">3dp</dimen>
+    <dimen name="spacing_sm">4dp</dimen>
+    <dimen name="spacing_md">6dp</dimen>
+    <dimen name="spacing_lg">8dp</dimen>
+
+    <!-- ══════════════════════════════════
+         SCREEN / CARD PADDING
+         ══════════════════════════════════ -->
+    <dimen name="screen_padding_h">10dp</dimen>
+    <dimen name="screen_padding_v">8dp</dimen>
+    <dimen name="card_padding">8dp</dimen>
+    <dimen name="card_padding_lg">10dp</dimen>
+    <dimen name="header_padding_h">10dp</dimen>
+    <dimen name="header_padding_v">8dp</dimen>
+    <dimen name="tile_padding_top">12dp</dimen>
+    <dimen name="tile_padding_bottom">10dp</dimen>
+    <dimen name="tile_padding_h">10dp</dimen>
+    <dimen name="tile_margin">4dp</dimen>
+    <dimen name="section_spacing">6dp</dimen>
+    <dimen name="item_spacing_top">6dp</dimen>
+    <dimen name="button_margin_h">10dp</dimen>
+
+    <!-- ══════════════════════════════════
+         HEIGHTS
+         ══════════════════════════════════ -->
+    <dimen name="toolbar_min_height">40dp</dimen>
+    <dimen name="button_height">38dp</dimen>
+    <dimen name="button_height_lg">44dp</dimen>
+    <dimen name="footer_height">24dp</dimen>
+    <dimen name="footer_height_lg">24dp</dimen>
+    <dimen name="tab_height">40dp</dimen>
+    <dimen name="audit_stripe_height">44dp</dimen>
+
+    <!-- ══════════════════════════════════
+         CORNER RADII
+         ══════════════════════════════════ -->
+    <dimen name="corner_xs">5dp</dimen>
+    <dimen name="corner_sm">6dp</dimen>
+    <dimen name="corner_md">8dp</dimen>
+    <dimen name="corner_lg">10dp</dimen>
+    <dimen name="corner_xl">12dp</dimen>
+
+</resources>

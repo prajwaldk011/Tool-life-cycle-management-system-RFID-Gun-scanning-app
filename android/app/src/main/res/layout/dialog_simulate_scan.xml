@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/screen_padding_h">
+
+    <!-- Info note -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/screen_padding_h"
+        app:cardCornerRadius="@dimen/corner_xs"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#FFF8E1">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/card_padding"
+            android:text="Testing mode — simulates RFID tag reads without a physical reader."
+            android:textColor="#E65100"
+            android:textSize="@dimen/text_md" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- EPC Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilEpc"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_lg"
+        android:hint="EPC Tag ID">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etEpc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapCharacters"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:fontFamily="monospace"
+            android:textSize="@dimen/text_xl" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Randomize button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRandomEpc"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginBottom="@dimen/screen_padding_h"
+        android:text="Generate Random EPC"
+        android:textSize="@dimen/text_lg"
+        app:strokeColor="#1565C0"
+        app:cornerRadius="@dimen/corner_xs" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="@dimen/screen_padding_h"
+        android:background="#E0E0E0" />
+
+    <!-- Auto simulate section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_lg"
+        android:text="AUTO SIMULATE"
+        android:textColor="#1565C0"
+        android:textSize="@dimen/text_sm"
+        android:textStyle="bold"
+        android:letterSpacing="0.1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSimulate5"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacing_md"
+            android:text="Add 5 Tags"
+            android:textSize="@dimen/text_lg"
+            app:backgroundTint="#1565C0"
+            app:cornerRadius="@dimen/corner_xs" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSimulate10"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:text="Add 10 Tags"
+            android:textSize="@dimen/text_lg"
+            app:backgroundTint="#1565C0"
+            app:cornerRadius="@dimen/corner_xs" />
+    </LinearLayout>
+
+</LinearLayout>

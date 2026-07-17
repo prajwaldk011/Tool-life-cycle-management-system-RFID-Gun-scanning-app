@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EFF3FB">
+
+    <!-- ══════════════════════════════════════════
+         HEADER  (Zebra-style blue gradient)
+         ══════════════════════════════════════════ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_header_gradient"
+        android:elevation="6dp">
+
+        <!-- Title row: Logo + App name + RFID status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="@dimen/header_padding_h"
+            android:paddingEnd="@dimen/header_padding_h"
+            android:paddingTop="@dimen/header_padding_v"
+            android:paddingBottom="@dimen/header_padding_v">
+
+            <ImageView
+                android:layout_width="@dimen/logo_md"
+                android:layout_height="@dimen/logo_md"
+                android:src="@drawable/rdl_logo"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/app_name" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="@dimen/spacing_lg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TOOL LIFE CYCLE"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_title"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MANAGEMENT"
+                    android:textColor="#BBDEFB"
+                    android:textSize="@dimen/text_xs"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.14" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/ivStatusIndicator"
+                android:layout_width="@dimen/icon_status_dot"
+                android:layout_height="@dimen/icon_status_dot"
+                android:src="@drawable/ic_circle"
+                android:contentDescription="RFID Status" />
+        </LinearLayout>
+
+        <!-- Server / connection bar (clickable → SettingsActivity) -->
+        <LinearLayout
+            android:id="@+id/cardServerSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#0A3D7A"
+            android:paddingStart="@dimen/header_padding_h"
+            android:paddingEnd="@dimen/header_padding_h"
+            android:paddingTop="@dimen/spacing_lg"
+            android:paddingBottom="@dimen/spacing_lg"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/ivServerStatus"
+                android:layout_width="@dimen/icon_status_dot"
+                android:layout_height="@dimen/icon_status_dot"
+                android:layout_marginEnd="@dimen/spacing_lg"
+                android:src="@drawable/ic_circle"
+                android:contentDescription="Server status" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvServerAddress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="192.168.1.51:3005"
+                    android:textColor="#FFFFFF"
+                    android:textSize="@dimen/text_md"
+                    android:textStyle="bold"
+                    android:fontFamily="monospace" />
+
+                <TextView
+                    android:id="@+id/tvServerStatusLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tap to configure server"
+                    android:textColor="#90CAF9"
+                    android:textSize="@dimen/text_xs" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Settings ›"
+                android:textColor="#90CAF9"
+                android:textSize="@dimen/text_sm"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ══════════════════════════════════════════
+         MODULE GRID  — 2-column, description text
+         ══════════════════════════════════════════ -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:background="#EFF3FB">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
+
+            <!-- ── Row 1: Scanned Tags  |  Live Session ── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="@dimen/spacing_xs">
+
+                <!-- Tile: Scanned Tags (Blue) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardScannedTags"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="@dimen/tile_margin"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardCornerRadius="@dimen/corner_lg"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:rippleColor="#1A1565C0">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingTop="@dimen/tile_padding_top"
+                        android:paddingBottom="@dimen/tile_padding_bottom"
+                        android:paddingLeft="@dimen/tile_padding_h"
+                        android:paddingRight="@dimen/tile_padding_h">
+
+                        <!-- Blue icon circle -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="@dimen/module_icon_circle"
+                            android:layout_height="@dimen/module_icon_circle"
+                            app:cardCornerRadius="@dimen/module_icon_circle_radius"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="#1565C0">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/ic_rfid_scan"
+                                android:tint="#FFFFFF"
+                                android:scaleType="center"
+                                android:padding="@dimen/module_icon_padding"
+                                android:contentDescription="Scanned Tags" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/item_spacing_top"
+                            android:text="Scanned Tags"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/text_lg"
+                            android:textStyle="bold"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:text="Scan &amp; submit RFID tags to server"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="@dimen/text_xs"
+                            android:gravity="center"
+                            android:maxLines="2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tile: Live Session (Teal) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardLiveScanSession"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="@dimen/tile_margin"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardCornerRadius="@dimen/corner_lg"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:rippleColor="#1A00695C">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingTop="@dimen/tile_padding_top"
+                        android:paddingBottom="@dimen/tile_padding_bottom"
+                        android:paddingLeft="@dimen/tile_padding_h"
+                        android:paddingRight="@dimen/tile_padding_h">
+
+                        <!-- Teal icon circle -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="@dimen/module_icon_circle"
+                            android:layout_height="@dimen/module_icon_circle"
+                            app:cardCornerRadius="@dimen/module_icon_circle_radius"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="#00695C">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/ic_nav_broadcast"
+                                android:tint="#FFFFFF"
+                                android:scaleType="center"
+                                android:padding="@dimen/module_icon_padding"
+                                android:contentDescription="Live Scan Session" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/item_spacing_top"
+                            android:text="Live Session"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/text_lg"
+                            android:textStyle="bold"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:text="Broadcast tags to all connected clients"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="@dimen/text_xs"
+                            android:gravity="center"
+                            android:maxLines="2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- ── Row 2: RFID Exclusion (full width) ── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="@dimen/spacing_xs">
+
+                <!-- Tile: RFID Exclusion (Teal) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardRfidExclusion"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="@dimen/tile_margin"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardCornerRadius="@dimen/corner_lg"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:rippleColor="#1A00695C">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingTop="@dimen/tile_padding_top"
+                        android:paddingBottom="@dimen/tile_padding_bottom"
+                        android:paddingLeft="@dimen/tile_padding_h"
+                        android:paddingRight="@dimen/tile_padding_h">
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="@dimen/module_icon_circle"
+                            android:layout_height="@dimen/module_icon_circle"
+                            app:cardCornerRadius="@dimen/module_icon_circle_radius"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="#00695C">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/ic_nav_lock"
+                                android:tint="#FFFFFF"
+                                android:scaleType="center"
+                                android:padding="@dimen/module_icon_padding"
+                                android:contentDescription="RFID Exclusion" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/item_spacing_top"
+                            android:text="RFID Exclusion"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/text_lg"
+                            android:textStyle="bold"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:text="Select tags to keep — others excluded"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="@dimen/text_xs"
+                            android:gravity="center"
+                            android:maxLines="2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- ── Row 3: Tool Search  |  Auditing ── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Tile: Tool Search (Blue) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardToolSearch"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="@dimen/tile_margin"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardCornerRadius="@dimen/corner_lg"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:rippleColor="#1A1565C0">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingTop="@dimen/tile_padding_top"
+                        android:paddingBottom="@dimen/tile_padding_bottom"
+                        android:paddingLeft="@dimen/tile_padding_h"
+                        android:paddingRight="@dimen/tile_padding_h">
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="@dimen/module_icon_circle"
+                            android:layout_height="@dimen/module_icon_circle"
+                            app:cardCornerRadius="@dimen/module_icon_circle_radius"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="#1565C0">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/ic_nav_search"
+                                android:tint="#FFFFFF"
+                                android:scaleType="center"
+                                android:padding="@dimen/module_icon_padding"
+                                android:contentDescription="Tool Search" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/item_spacing_top"
+                            android:text="Tool Search"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/text_lg"
+                            android:textStyle="bold"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:text="Find tool by control number"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="@dimen/text_xs"
+                            android:gravity="center"
+                            android:maxLines="2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Tile: Auditing (Teal) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardAuditing"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="@dimen/tile_margin"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardCornerRadius="@dimen/corner_lg"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:rippleColor="#1A00695C">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal"
+                        android:paddingTop="@dimen/tile_padding_top"
+                        android:paddingBottom="@dimen/tile_padding_bottom"
+                        android:paddingLeft="@dimen/tile_padding_h"
+                        android:paddingRight="@dimen/tile_padding_h">
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="@dimen/module_icon_circle"
+                            android:layout_height="@dimen/module_icon_circle"
+                            app:cardCornerRadius="@dimen/module_icon_circle_radius"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="#00695C">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/ic_nav_audit"
+                                android:tint="#FFFFFF"
+                                android:scaleType="center"
+                                android:padding="@dimen/module_icon_padding"
+                                android:contentDescription="Auditing" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/item_spacing_top"
+                            android:text="Auditing"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/text_lg"
+                            android:textStyle="bold"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_xs"
+                            android:text="Scan tags to verify calibration status"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="@dimen/text_xs"
+                            android:gravity="center"
+                            android:maxLines="2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/footer_height"
+        android:gravity="center"
+        android:background="@color/primary_blue"
+        android:text="@string/footer_text"
+        android:textColor="#BBDEFB"
+        android:textSize="@dimen/text_xs" />
+
+</LinearLayout>

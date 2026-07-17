@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradle --version)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(mysql -u root -e \"USE hondadb; DESCRIBE type_details; SELECT * FROM type_details LIMIT 5;\")"
+    ]
+  }
+}

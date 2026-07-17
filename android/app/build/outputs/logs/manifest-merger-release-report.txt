@@ -1,0 +1,497 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:2:1-88:12
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:2:1-88:12
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:2:1-88:12
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:2:1-88:12
+MERGED from [rfidseriallib.aar] /home/prajwald/.gradle/caches/transforms-4/2bab9317df8ac27311b1f2e6e4b524e3/transformed/jetified-rfidseriallib/AndroidManifest.xml:2:1-9:12
+MERGED from [API3_ZIOTC-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/a3294b442db2d0286f677f89c1d23661/transformed/jetified-API3_ZIOTC-release-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_ASCII-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/c510566cf4f0f8f0014320f1d3b4ede3/transformed/jetified-API3_ASCII-release-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_NGE-Transportrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/bc7f17378e69ac6fd5bc974e58bf2dbb/transformed/jetified-API3_NGE-Transportrelease-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:2:1-17:12
+MERGED from [API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d315972192d78f64fe00c7061a3e258/transformed/jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238/AndroidManifest.xml:2:1-9:12
+MERGED from [rfidhostlib.aar] /home/prajwald/.gradle/caches/transforms-4/f4f1bcf1af915637b6ed76cd06703564/transformed/jetified-rfidhostlib/AndroidManifest.xml:2:1-11:12
+MERGED from [API3_LLRP-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/85cb80441d7cae9c7580bea83eaa4bfa/transformed/jetified-API3_LLRP-release-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_INTERFACE-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d72c610f3d4da079ab70bcbfbfe7be4/transformed/jetified-API3_INTERFACE-release-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_NGEUSB-Transportrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/a75ae216bd9766b06433f7c8fd98c7e0/transformed/jetified-API3_NGEUSB-Transportrelease-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_TRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/173153fd5b0a2612683c74e18a06fdd4/transformed/jetified-API3_TRANSPORT-release-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_CMN-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/7df31c361f375eea5ccb6f6abd828104/transformed/jetified-API3_CMN-release-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:2:1-10:12
+MERGED from [API3_NGE-protocolrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/d5b24dc39faf61d113b2a3e0f6a987b8/transformed/jetified-API3_NGE-protocolrelease-2.0.5.238/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:viewbinding:8.5.2] /home/prajwald/.gradle/caches/transforms-4/2d5024bcd8ab7ec61e89831b306d4e92/transformed/jetified-viewbinding-8.5.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] /home/prajwald/.gradle/caches/transforms-4/37bd013277d2371418a4f74250ac8f4d/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/prajwald/.gradle/caches/transforms-4/70b7b151f3dea3fcbd741755e88cd74f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/prajwald/.gradle/caches/transforms-4/ce846cd3f4d13bc357fb995e3d5d2260/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/prajwald/.gradle/caches/transforms-4/e256df3718cfc01d3606bd46a5010a10/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /home/prajwald/.gradle/caches/transforms-4/ca3178a0a9d7048b3ea524c93cfa6db4/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /home/prajwald/.gradle/caches/transforms-4/58a449e88eabc6749149664b7d03c7f0/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.3.6] /home/prajwald/.gradle/caches/transforms-4/919b598e297fcac0a309be0c74dbe4ab/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] /home/prajwald/.gradle/caches/transforms-4/b3867f37e6575b15c33fbb83a901242c/transformed/jetified-activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/prajwald/.gradle/caches/transforms-4/9697a37d2ebda446cf892f085933c081/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /home/prajwald/.gradle/caches/transforms-4/cc81c2313115387d1a37c82999e9c7f5/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/prajwald/.gradle/caches/transforms-4/5a150eac2e0e1661cd0684d5f59b5b03/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/prajwald/.gradle/caches/transforms-4/61b219a2b665b6b546f1e59adca8aa9b/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/prajwald/.gradle/caches/transforms-4/d8afdba4181a1867b941ffe133fe991e/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /home/prajwald/.gradle/caches/transforms-4/205a264454f5bdc2be9b56f538431f8c/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/prajwald/.gradle/caches/transforms-4/1e66e847deaeabda61570d33aeb4ad30/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/prajwald/.gradle/caches/transforms-4/e972b7f3439ae3a41ed1aa77f1c7553e/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/prajwald/.gradle/caches/transforms-4/0df3cf8107b3b4bfd003a0c10e967828/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/prajwald/.gradle/caches/transforms-4/06f91cd60301ec54e20a248ff381e00d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/prajwald/.gradle/caches/transforms-4/978336ae91e7d9636251d683676c7178/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /home/prajwald/.gradle/caches/transforms-4/09077bf08c8a6e2743e7ae120922f09e/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/prajwald/.gradle/caches/transforms-4/cfae795a30b5749019adb16b86fd7efa/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/prajwald/.gradle/caches/transforms-4/643c38825c638985fb5db81e940b058f/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/prajwald/.gradle/caches/transforms-4/9be6c0da99fe56031d066936709320b8/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/prajwald/.gradle/caches/transforms-4/013ec019bc3f9d28df84c190ad11a37e/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/fad9e949c834b755c8507124b673a704/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/8a41665acba22d455a49e5c7a449ff60/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/prajwald/.gradle/caches/transforms-4/8459bfb3fcdc07ec0f64389e1dfdeab5/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/prajwald/.gradle/caches/transforms-4/7247a6462daa6f195bbd99defc7a7b55/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/prajwald/.gradle/caches/transforms-4/090621f70747368b71a5cd1bd2a1a74a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/41af083ac3536cc7f4106f3e77fb01f6/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/836be34beda6588c2c2206992cf5a9c6/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/prajwald/.gradle/caches/transforms-4/b0d2cb51899a3ebd31041cbe4a7bbd4b/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] /home/prajwald/.gradle/caches/transforms-4/6b7a456a910c2afa65a2fc81e5a1c28f/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/prajwald/.gradle/caches/transforms-4/e76862c6d3a421ba3db0384e233285b4/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/prajwald/.gradle/caches/transforms-4/d814ca451105dabea02bcec90e6bcb46/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/prajwald/.gradle/caches/transforms-4/bc7a4bf277149cd725177ff7227aa107/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/prajwald/.gradle/caches/transforms-4/f4566fc3dff8a1f2da440ae8c618a497/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prajwald/.gradle/caches/transforms-4/c5afd2a504f14eeab966c4aac1675576/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/prajwald/.gradle/caches/transforms-4/2b6757631f6c82bea10a1f71ec8ad749/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/prajwald/.gradle/caches/transforms-4/dca3f59ed488c9f5b3cdfc0706dfd451/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/prajwald/.gradle/caches/transforms-4/ee03086eba8142b07f97944fe9a51105/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/prajwald/.gradle/caches/transforms-4/adbf308a6ff417fe0b5ebffc3d010fa0/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/prajwald/.gradle/caches/transforms-4/9c62680f4c36a5b3dbcd721e56332d6c/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:6:22-76
+application
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:8:5-86:19
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:8:5-86:19
+MERGED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:13:5-15:44
+MERGED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:13:5-15:44
+MERGED from [rfidhostlib.aar] /home/prajwald/.gradle/caches/transforms-4/f4f1bcf1af915637b6ed76cd06703564/transformed/jetified-rfidhostlib/AndroidManifest.xml:9:5-20
+MERGED from [rfidhostlib.aar] /home/prajwald/.gradle/caches/transforms-4/f4f1bcf1af915637b6ed76cd06703564/transformed/jetified-rfidhostlib/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.material:material:1.11.0] /home/prajwald/.gradle/caches/transforms-4/37bd013277d2371418a4f74250ac8f4d/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] /home/prajwald/.gradle/caches/transforms-4/37bd013277d2371418a4f74250ac8f4d/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/prajwald/.gradle/caches/transforms-4/70b7b151f3dea3fcbd741755e88cd74f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/prajwald/.gradle/caches/transforms-4/70b7b151f3dea3fcbd741755e88cd74f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prajwald/.gradle/caches/transforms-4/c5afd2a504f14eeab966c4aac1675576/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prajwald/.gradle/caches/transforms-4/c5afd2a504f14eeab966c4aac1675576/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:12:9-41
+	android:roundIcon
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:13:9-54
+	android:icon
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:11:9-43
+	android:allowBackup
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:9:9-35
+		REJECTED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:14:9-36
+	android:theme
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:15:9-51
+	tools:replace
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:10:9-44
+	android:usesCleartextTraffic
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:16:9-44
+activity#com.rdl.toollifecycle.ui.HomeActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:19:9-27:20
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:22:13-49
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:21:13-36
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:20:13-44
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:25:17-77
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:25:27-74
+activity#com.rdl.toollifecycle.ui.MainActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:29:9-34:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:32:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:34:13-58
+	android:windowSoftInputMode
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:33:13-55
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:30:13-44
+activity#com.rdl.toollifecycle.ui.ToolDetailActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:36:9-40:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:39:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:40:13-58
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:37:13-50
+activity#com.rdl.toollifecycle.ui.InventoryActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:42:9-46:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:45:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:46:13-58
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:44:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:43:13-49
+activity#com.rdl.toollifecycle.ui.SettingsActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:48:9-52:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:51:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:52:13-58
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:50:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:49:13-48
+activity#com.rdl.toollifecycle.ui.DrawerScanActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:54:9-59:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:57:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:59:13-58
+	android:windowSoftInputMode
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:58:13-55
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:56:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:55:13-50
+activity#com.rdl.toollifecycle.ui.ToolSearchActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:61:9-66:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:64:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:66:13-58
+	android:windowSoftInputMode
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:65:13-55
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:63:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:62:13-50
+activity#com.rdl.toollifecycle.ui.LiveScanSessionActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:68:9-72:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:71:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:72:13-58
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:70:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:69:13-55
+activity#com.rdl.toollifecycle.ui.RfidExclusionActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:74:9-78:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:77:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:78:13-58
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:76:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:75:13-53
+activity#com.rdl.toollifecycle.ui.AuditingActivity
+ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:80:9-84:61
+	android:screenOrientation
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:83:13-49
+	android:parentActivityName
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:84:13-58
+	android:exported
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:82:13-37
+	android:name
+		ADDED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml:81:13-48
+uses-sdk
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+MERGED from [rfidseriallib.aar] /home/prajwald/.gradle/caches/transforms-4/2bab9317df8ac27311b1f2e6e4b524e3/transformed/jetified-rfidseriallib/AndroidManifest.xml:5:5-7:41
+MERGED from [rfidseriallib.aar] /home/prajwald/.gradle/caches/transforms-4/2bab9317df8ac27311b1f2e6e4b524e3/transformed/jetified-rfidseriallib/AndroidManifest.xml:5:5-7:41
+MERGED from [API3_ZIOTC-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/a3294b442db2d0286f677f89c1d23661/transformed/jetified-API3_ZIOTC-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_ZIOTC-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/a3294b442db2d0286f677f89c1d23661/transformed/jetified-API3_ZIOTC-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_ASCII-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/c510566cf4f0f8f0014320f1d3b4ede3/transformed/jetified-API3_ASCII-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_ASCII-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/c510566cf4f0f8f0014320f1d3b4ede3/transformed/jetified-API3_ASCII-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_NGE-Transportrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/bc7f17378e69ac6fd5bc974e58bf2dbb/transformed/jetified-API3_NGE-Transportrelease-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_NGE-Transportrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/bc7f17378e69ac6fd5bc974e58bf2dbb/transformed/jetified-API3_NGE-Transportrelease-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:5:5-44
+MERGED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:5:5-44
+MERGED from [API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d315972192d78f64fe00c7061a3e258/transformed/jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d315972192d78f64fe00c7061a3e258/transformed/jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [rfidhostlib.aar] /home/prajwald/.gradle/caches/transforms-4/f4f1bcf1af915637b6ed76cd06703564/transformed/jetified-rfidhostlib/AndroidManifest.xml:5:5-7:41
+MERGED from [rfidhostlib.aar] /home/prajwald/.gradle/caches/transforms-4/f4f1bcf1af915637b6ed76cd06703564/transformed/jetified-rfidhostlib/AndroidManifest.xml:5:5-7:41
+MERGED from [API3_LLRP-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/85cb80441d7cae9c7580bea83eaa4bfa/transformed/jetified-API3_LLRP-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_LLRP-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/85cb80441d7cae9c7580bea83eaa4bfa/transformed/jetified-API3_LLRP-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_INTERFACE-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d72c610f3d4da079ab70bcbfbfe7be4/transformed/jetified-API3_INTERFACE-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_INTERFACE-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d72c610f3d4da079ab70bcbfbfe7be4/transformed/jetified-API3_INTERFACE-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_NGEUSB-Transportrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/a75ae216bd9766b06433f7c8fd98c7e0/transformed/jetified-API3_NGEUSB-Transportrelease-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_NGEUSB-Transportrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/a75ae216bd9766b06433f7c8fd98c7e0/transformed/jetified-API3_NGEUSB-Transportrelease-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_TRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/173153fd5b0a2612683c74e18a06fdd4/transformed/jetified-API3_TRANSPORT-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_TRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/173153fd5b0a2612683c74e18a06fdd4/transformed/jetified-API3_TRANSPORT-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_CMN-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/7df31c361f375eea5ccb6f6abd828104/transformed/jetified-API3_CMN-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_CMN-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/7df31c361f375eea5ccb6f6abd828104/transformed/jetified-API3_CMN-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_NGE-protocolrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/d5b24dc39faf61d113b2a3e0f6a987b8/transformed/jetified-API3_NGE-protocolrelease-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [API3_NGE-protocolrelease-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/d5b24dc39faf61d113b2a3e0f6a987b8/transformed/jetified-API3_NGE-protocolrelease-2.0.5.238/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.2] /home/prajwald/.gradle/caches/transforms-4/2d5024bcd8ab7ec61e89831b306d4e92/transformed/jetified-viewbinding-8.5.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.2] /home/prajwald/.gradle/caches/transforms-4/2d5024bcd8ab7ec61e89831b306d4e92/transformed/jetified-viewbinding-8.5.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] /home/prajwald/.gradle/caches/transforms-4/37bd013277d2371418a4f74250ac8f4d/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] /home/prajwald/.gradle/caches/transforms-4/37bd013277d2371418a4f74250ac8f4d/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/prajwald/.gradle/caches/transforms-4/70b7b151f3dea3fcbd741755e88cd74f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/prajwald/.gradle/caches/transforms-4/70b7b151f3dea3fcbd741755e88cd74f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/prajwald/.gradle/caches/transforms-4/ce846cd3f4d13bc357fb995e3d5d2260/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/prajwald/.gradle/caches/transforms-4/ce846cd3f4d13bc357fb995e3d5d2260/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/prajwald/.gradle/caches/transforms-4/e256df3718cfc01d3606bd46a5010a10/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/prajwald/.gradle/caches/transforms-4/e256df3718cfc01d3606bd46a5010a10/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /home/prajwald/.gradle/caches/transforms-4/ca3178a0a9d7048b3ea524c93cfa6db4/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /home/prajwald/.gradle/caches/transforms-4/ca3178a0a9d7048b3ea524c93cfa6db4/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /home/prajwald/.gradle/caches/transforms-4/58a449e88eabc6749149664b7d03c7f0/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /home/prajwald/.gradle/caches/transforms-4/58a449e88eabc6749149664b7d03c7f0/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] /home/prajwald/.gradle/caches/transforms-4/919b598e297fcac0a309be0c74dbe4ab/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /home/prajwald/.gradle/caches/transforms-4/919b598e297fcac0a309be0c74dbe4ab/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] /home/prajwald/.gradle/caches/transforms-4/b3867f37e6575b15c33fbb83a901242c/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /home/prajwald/.gradle/caches/transforms-4/b3867f37e6575b15c33fbb83a901242c/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/prajwald/.gradle/caches/transforms-4/9697a37d2ebda446cf892f085933c081/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/prajwald/.gradle/caches/transforms-4/9697a37d2ebda446cf892f085933c081/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /home/prajwald/.gradle/caches/transforms-4/cc81c2313115387d1a37c82999e9c7f5/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /home/prajwald/.gradle/caches/transforms-4/cc81c2313115387d1a37c82999e9c7f5/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/prajwald/.gradle/caches/transforms-4/5a150eac2e0e1661cd0684d5f59b5b03/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/prajwald/.gradle/caches/transforms-4/5a150eac2e0e1661cd0684d5f59b5b03/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/prajwald/.gradle/caches/transforms-4/61b219a2b665b6b546f1e59adca8aa9b/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/prajwald/.gradle/caches/transforms-4/61b219a2b665b6b546f1e59adca8aa9b/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/prajwald/.gradle/caches/transforms-4/d8afdba4181a1867b941ffe133fe991e/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/prajwald/.gradle/caches/transforms-4/d8afdba4181a1867b941ffe133fe991e/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /home/prajwald/.gradle/caches/transforms-4/205a264454f5bdc2be9b56f538431f8c/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /home/prajwald/.gradle/caches/transforms-4/205a264454f5bdc2be9b56f538431f8c/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/prajwald/.gradle/caches/transforms-4/1e66e847deaeabda61570d33aeb4ad30/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/prajwald/.gradle/caches/transforms-4/1e66e847deaeabda61570d33aeb4ad30/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/prajwald/.gradle/caches/transforms-4/e972b7f3439ae3a41ed1aa77f1c7553e/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/prajwald/.gradle/caches/transforms-4/e972b7f3439ae3a41ed1aa77f1c7553e/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/prajwald/.gradle/caches/transforms-4/0df3cf8107b3b4bfd003a0c10e967828/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/prajwald/.gradle/caches/transforms-4/0df3cf8107b3b4bfd003a0c10e967828/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/prajwald/.gradle/caches/transforms-4/06f91cd60301ec54e20a248ff381e00d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/prajwald/.gradle/caches/transforms-4/06f91cd60301ec54e20a248ff381e00d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/prajwald/.gradle/caches/transforms-4/978336ae91e7d9636251d683676c7178/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/prajwald/.gradle/caches/transforms-4/978336ae91e7d9636251d683676c7178/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /home/prajwald/.gradle/caches/transforms-4/09077bf08c8a6e2743e7ae120922f09e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/prajwald/.gradle/caches/transforms-4/09077bf08c8a6e2743e7ae120922f09e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/prajwald/.gradle/caches/transforms-4/cfae795a30b5749019adb16b86fd7efa/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/prajwald/.gradle/caches/transforms-4/cfae795a30b5749019adb16b86fd7efa/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/prajwald/.gradle/caches/transforms-4/643c38825c638985fb5db81e940b058f/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/prajwald/.gradle/caches/transforms-4/643c38825c638985fb5db81e940b058f/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/prajwald/.gradle/caches/transforms-4/9be6c0da99fe56031d066936709320b8/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/prajwald/.gradle/caches/transforms-4/9be6c0da99fe56031d066936709320b8/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/prajwald/.gradle/caches/transforms-4/013ec019bc3f9d28df84c190ad11a37e/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/prajwald/.gradle/caches/transforms-4/013ec019bc3f9d28df84c190ad11a37e/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/fad9e949c834b755c8507124b673a704/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/fad9e949c834b755c8507124b673a704/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/8a41665acba22d455a49e5c7a449ff60/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/8a41665acba22d455a49e5c7a449ff60/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/prajwald/.gradle/caches/transforms-4/8459bfb3fcdc07ec0f64389e1dfdeab5/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/prajwald/.gradle/caches/transforms-4/8459bfb3fcdc07ec0f64389e1dfdeab5/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/prajwald/.gradle/caches/transforms-4/7247a6462daa6f195bbd99defc7a7b55/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/prajwald/.gradle/caches/transforms-4/7247a6462daa6f195bbd99defc7a7b55/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/prajwald/.gradle/caches/transforms-4/090621f70747368b71a5cd1bd2a1a74a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/prajwald/.gradle/caches/transforms-4/090621f70747368b71a5cd1bd2a1a74a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/41af083ac3536cc7f4106f3e77fb01f6/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/41af083ac3536cc7f4106f3e77fb01f6/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/836be34beda6588c2c2206992cf5a9c6/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /home/prajwald/.gradle/caches/transforms-4/836be34beda6588c2c2206992cf5a9c6/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/prajwald/.gradle/caches/transforms-4/b0d2cb51899a3ebd31041cbe4a7bbd4b/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/prajwald/.gradle/caches/transforms-4/b0d2cb51899a3ebd31041cbe4a7bbd4b/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /home/prajwald/.gradle/caches/transforms-4/6b7a456a910c2afa65a2fc81e5a1c28f/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /home/prajwald/.gradle/caches/transforms-4/6b7a456a910c2afa65a2fc81e5a1c28f/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/prajwald/.gradle/caches/transforms-4/e76862c6d3a421ba3db0384e233285b4/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/prajwald/.gradle/caches/transforms-4/e76862c6d3a421ba3db0384e233285b4/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/prajwald/.gradle/caches/transforms-4/d814ca451105dabea02bcec90e6bcb46/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/prajwald/.gradle/caches/transforms-4/d814ca451105dabea02bcec90e6bcb46/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/prajwald/.gradle/caches/transforms-4/bc7a4bf277149cd725177ff7227aa107/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/prajwald/.gradle/caches/transforms-4/bc7a4bf277149cd725177ff7227aa107/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/prajwald/.gradle/caches/transforms-4/f4566fc3dff8a1f2da440ae8c618a497/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/prajwald/.gradle/caches/transforms-4/f4566fc3dff8a1f2da440ae8c618a497/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prajwald/.gradle/caches/transforms-4/c5afd2a504f14eeab966c4aac1675576/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prajwald/.gradle/caches/transforms-4/c5afd2a504f14eeab966c4aac1675576/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/prajwald/.gradle/caches/transforms-4/2b6757631f6c82bea10a1f71ec8ad749/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/prajwald/.gradle/caches/transforms-4/2b6757631f6c82bea10a1f71ec8ad749/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/prajwald/.gradle/caches/transforms-4/dca3f59ed488c9f5b3cdfc0706dfd451/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/prajwald/.gradle/caches/transforms-4/dca3f59ed488c9f5b3cdfc0706dfd451/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/prajwald/.gradle/caches/transforms-4/ee03086eba8142b07f97944fe9a51105/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/prajwald/.gradle/caches/transforms-4/ee03086eba8142b07f97944fe9a51105/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/prajwald/.gradle/caches/transforms-4/adbf308a6ff417fe0b5ebffc3d010fa0/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/prajwald/.gradle/caches/transforms-4/adbf308a6ff417fe0b5ebffc3d010fa0/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/prajwald/.gradle/caches/transforms-4/9c62680f4c36a5b3dbcd721e56332d6c/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/prajwald/.gradle/caches/transforms-4/9c62680f4c36a5b3dbcd721e56332d6c/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/prajwald/projects/RFID/RFID Gun Scan App/V 1.2/RFID_APP_ZEBRA_NEW/android/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.BLUETOOTH
+ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:7:5-68
+	android:name
+		ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:7:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:8:5-74
+	android:name
+		ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:8:22-71
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:9:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:10:5-79
+	android:name
+		ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:10:22-76
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:11:5-76
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:7:5-76
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:7:5-76
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:8:5-76
+MERGED from [API3_READER-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8a791ebc4b0d4e10775946274c8c635b/transformed/jetified-API3_READER-release-2.0.5.238/AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from [BarcodeScannerLibrary.aar] /home/prajwald/.gradle/caches/transforms-4/b6d7430eaa9e12d3038197bc8debce17/transformed/jetified-BarcodeScannerLibrary/AndroidManifest.xml:11:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from [API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d315972192d78f64fe00c7061a3e258/transformed/jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238/AndroidManifest.xml:7:5-80
+	android:name
+		ADDED from [API3_ZIOTCTRANSPORT-release-2.0.5.238.aar] /home/prajwald/.gradle/caches/transforms-4/8d315972192d78f64fe00c7061a3e258/transformed/jetified-API3_ZIOTCTRANSPORT-release-2.0.5.238/AndroidManifest.xml:7:22-77
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/prajwald/.gradle/caches/transforms-4/f7c5314e6d83dcd3128c359653bb7dea/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /home/prajwald/.gradle/caches/transforms-4/a1a57a0884cd16e03400608199603dfa/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.rdl.toollifecycle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.rdl.toollifecycle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/prajwald/.gradle/caches/transforms-4/c9cd83be15381d3aa5343fb66962032e/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/prajwald/.gradle/caches/transforms-4/21b21d20a5f63cdfc52e64d310cb38dd/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/prajwald/.gradle/caches/transforms-4/a5a180b8be52768cfe182ecf67187f68/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_md"
+    app:cardCornerRadius="@dimen/corner_xs"
+    app:cardElevation="1dp"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- Row 1: Index + EPC + Sync icon + Remove -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvIndex"
+                android:layout_width="@dimen/badge_index_size"
+                android:layout_height="@dimen/badge_index_size"
+                android:gravity="center"
+                android:text="#1"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_xs"
+                android:textStyle="bold"
+                android:background="@drawable/bg_index_badge" />
+
+            <TextView
+                android:id="@+id/tvEpc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/spacing_lg"
+                android:text="EPC: 000000000000000000000000"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_sm"
+                android:fontFamily="monospace"
+                android:ellipsize="end"
+                android:singleLine="true" />
+
+            <ImageView
+                android:id="@+id/ivSyncStatus"
+                android:layout_width="@dimen/icon_md"
+                android:layout_height="@dimen/icon_md"
+                android:src="@drawable/ic_sync"
+                android:contentDescription="Sync status" />
+
+            <ImageButton
+                android:id="@+id/btnRemoveTag"
+                android:layout_width="@dimen/badge_index_size"
+                android:layout_height="@dimen/badge_index_size"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Remove tag"
+                android:tint="@color/status_red" />
+
+        </LinearLayout>
+
+        <!-- Row 2: Tool Name -->
+        <TextView
+            android:id="@+id/tvToolName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="Tool Name"
+            android:textColor="@color/primary_blue"
+            android:textSize="@dimen/text_lg"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <!-- Row 2b: Control No + Status badge -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="2dp">
+
+            <TextView
+                android:id="@+id/tvToolCode"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Control No: T-001"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_sm"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ACTIVE"
+                android:textColor="@color/white"
+                android:textSize="@dimen/text_xs"
+                android:textStyle="bold"
+                android:background="@drawable/bg_status_badge"
+                android:paddingHorizontal="@dimen/spacing_lg"
+                android:paddingVertical="@dimen/spacing_xs"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Unregistered / status label -->
+        <TextView
+            android:id="@+id/tvUnregistered"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="Unregistered Tag"
+            android:textColor="@color/status_orange"
+            android:textSize="@dimen/text_sm"
+            android:textStyle="italic"
+            android:visibility="visible" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
